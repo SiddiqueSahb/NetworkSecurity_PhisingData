@@ -1,0 +1,29 @@
+[2025-08-08 20:01:43,898] 19 root - INFO - Data ingestion started
+[2025-08-08 20:01:46,941] 67 root - INFO - Splitting data into train and test
+[2025-08-08 20:01:46,941] 68 root - INFO - Exited split_data_as_train_test method of DataIngestion class
+[2025-08-08 20:01:46,942] 71 root - INFO - Exporting train and test file path.
+[2025-08-08 20:01:46,973] 74 root - INFO - Exported train and test file path.
+[2025-08-08 20:01:46,973] 21 root - INFO - Data ingestion completed
+[2025-08-08 20:01:46,976] 27 root - INFO - Initiate the data validation
+[2025-08-08 20:01:46,987] 62 root - INFO - Required number of columns: 2
+[2025-08-08 20:01:46,987] 63 root - INFO - Dataframe has columns: 31
+[2025-08-08 20:01:46,987] 62 root - INFO - Required number of columns: 2
+[2025-08-08 20:01:46,987] 63 root - INFO - Dataframe has columns: 31
+[2025-08-08 20:01:47,079] 29 root - INFO - Data ingestion completed
+[2025-08-08 20:01:47,079] 34 root - INFO - data Transformation started
+[2025-08-08 20:01:47,079] 71 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[2025-08-08 20:01:47,079] 73 root - INFO - Starting data transformation
+[2025-08-08 20:01:47,090] 53 root - INFO - Entered get_data_transformer_object method of Transformation class
+[2025-08-08 20:01:47,090] 59 root - INFO - Initialise KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[2025-08-08 20:01:47,094] 63 root - INFO - Entered the save_object method of MainUtils class
+[2025-08-08 20:01:47,097] 72 root - INFO - Exited the save_object method of MainUtils class
+[2025-08-08 20:01:47,097] 63 root - INFO - Entered the save_object method of MainUtils class
+[2025-08-08 20:01:47,101] 72 root - INFO - Exited the save_object method of MainUtils class
+[2025-08-08 20:01:47,102] 38 root - INFO - data Transformation completed
+[2025-08-08 20:01:47,102] 41 root - INFO - Model Training sstared
+[2025-08-08 20:03:36,797] 63 root - INFO - Entered the save_object method of MainUtils class
+[2025-08-08 20:03:36,797] 72 root - INFO - Exited the save_object method of MainUtils class
+[2025-08-08 20:03:36,797] 63 root - INFO - Entered the save_object method of MainUtils class
+[2025-08-08 20:03:36,800] 72 root - INFO - Exited the save_object method of MainUtils class
+[2025-08-08 20:03:36,800] 112 root - INFO - Model trainer artifact: ModelTrainerArtifact(trained_model_file_path='Artifact/08_08_2025_20_01_43/model_trainer/trained_model/model.pkl', train_metric_artifact=ClassificationMetricArtifact(f1_score=0.991638964440415, precision_score=0.989744620953147, recall_score=0.9935405732741219), test_metric_artifact=ClassificationMetricArtifact(f1_score=0.9748867846850556, precision_score=0.965742251223491, recall_score=0.9842061512884456))
+[2025-08-08 20:03:36,800] 45 root - INFO - Model Training artifact created

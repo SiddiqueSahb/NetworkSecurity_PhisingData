@@ -1,0 +1,6 @@
+[2025-08-05 18:24:05,034] 15 root - INFO - Data ingestion started
+[2025-08-05 18:24:58,560] 67 root - INFO - Splitting data into train and test
+[2025-08-05 18:24:58,561] 68 root - INFO - Exited split_data_as_train_test method of DataIngestion class
+[2025-08-05 18:24:58,561] 71 root - INFO - Exporting train and test file path.
+[2025-08-05 18:25:00,062] 74 root - INFO - Exported train and test file path.
+[2025-08-05 18:25:00,064] 17 root - INFO - Data ingestion completed

@@ -1,0 +1,23 @@
+[2025-08-08 19:38:49,426] 18 root - INFO - Data ingestion started
+[2025-08-08 19:38:52,076] 67 root - INFO - Splitting data into train and test
+[2025-08-08 19:38:52,076] 68 root - INFO - Exited split_data_as_train_test method of DataIngestion class
+[2025-08-08 19:38:52,076] 71 root - INFO - Exporting train and test file path.
+[2025-08-08 19:38:52,107] 74 root - INFO - Exported train and test file path.
+[2025-08-08 19:38:52,107] 20 root - INFO - Data ingestion completed
+[2025-08-08 19:38:52,111] 26 root - INFO - Initiate the data validation
+[2025-08-08 19:38:52,122] 62 root - INFO - Required number of columns: 2
+[2025-08-08 19:38:52,122] 63 root - INFO - Dataframe has columns: 31
+[2025-08-08 19:38:52,122] 62 root - INFO - Required number of columns: 2
+[2025-08-08 19:38:52,122] 63 root - INFO - Dataframe has columns: 31
+[2025-08-08 19:38:52,208] 28 root - INFO - Data ingestion completed
+[2025-08-08 19:38:52,208] 33 root - INFO - data Transformation started
+[2025-08-08 19:38:52,208] 71 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[2025-08-08 19:38:52,208] 73 root - INFO - Starting data transformation
+[2025-08-08 19:38:52,218] 53 root - INFO - Entered get_data_transformer_object method of Transformation class
+[2025-08-08 19:38:52,218] 59 root - INFO - Initialise KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[2025-08-08 19:38:52,223] 61 root - INFO - Entered the save_object method of MainUtils class
+[2025-08-08 19:38:52,227] 70 root - INFO - Exited the save_object method of MainUtils class
+[2025-08-08 19:38:52,228] 61 root - INFO - Entered the save_object method of MainUtils class
+[2025-08-08 19:38:52,231] 70 root - INFO - Exited the save_object method of MainUtils class
+[2025-08-08 19:38:52,232] 37 root - INFO - data Transformation completed
+[2025-08-08 19:38:52,232] 40 root - INFO - Model Training sstared

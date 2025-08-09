@@ -1,0 +1,130 @@
+import yaml
+from networksecurity.exception.exception import NetworkSecurityException
+from networksecurity.logging.logger import logging
+import os, sys
+import numpy as np
+import pickle
+
+from sklearn.metrics import r2_score
+from sklearn.model_selection import GridSearchCV
+
+def read_yaml_file(file_path: str) -> dict:
+    try:
+        # Open the YAML file in binary read mode
+        with open(file_path, "rb") as yaml_file:
+            # Parse the YAML content into a Python dictionary
+            return yaml.safe_load(yaml_file)
+    except Exception as e:
+        # Raise a custom exception if anything goes wrong
+        raise NetworkSecurityException(e, sys) from e 
+
+
+def write_yaml_file(file_path: str, content: object, replace: bool = False) -> None:
+    try:
+        # If replace is True and file exists, remove the existing file
+        if replace:
+            if os.path.exists(file_path):
+                os.remove(file_path)
+        
+        # Ensure the directory path exists
+        os.makedirs(os.path.dirname(file_path), exist_ok=True)
+
+        # Write the content to the YAML file in write mode
+        with open(file_path, "w") as file:
+            yaml.dump(content, file)
+    except Exception as e:
+        # Raise a custom exception for error handling
+        raise NetworkSecurityException(e, sys)
+
+
+def save_numpy_array_data(file_path: str, array: np.array):
+    """
+    Save numpy array data to file
+    file_path: str location of file to save
+    array: np.array data to save
+    """
+    try:
+        # Extract directory path from the file path
+        dir_path = os.path.dirname(file_path)
+
+        # Create the directory if it doesn't exist
+        os.makedirs(dir_path, exist_ok=True)
+
+        # Save the numpy array to a binary .npy file using write-binary mode
+        with open(file_path, "wb") as file_obj:
+            np.save(file_obj, array)
+    except Exception as e:
+        # Raise a custom exception with system info if error occurs
+        raise NetworkSecurityException(e, sys) from e
+
+
+def save_object(file_path: str, obj: object) -> None:
+    try:
+        logging.info("Entered the save_object method of MainUtils class")
+        
+        # Create the directory if it doesn't exist
+        os.makedirs(os.path.dirname(file_path), exist_ok=True)
+
+        # Serialize and save the Python object using pickle
+        with open(file_path, "wb") as file_obj:
+            pickle.dump(obj, file_obj)
+        
+        logging.info("Exited the save_object method of MainUtils class")
+    except Exception as e:
+        # Raise a custom exception if saving the object fails
+        raise NetworkSecurityException(e, sys) from e
+
+    
+def load_object(file_path: str, ) -> object:
+    try:
+        if not os.path.exists(file_path):
+            raise Exception(f"The file: {file_path} is not exists")
+        with open(file_path, "rb") as file_obj:
+            print(file_obj)
+            return pickle.load(file_obj)
+    except Exception as e:
+        raise NetworkSecurityException(e, sys) from e
+    
+def load_numpy_array_data(file_path: str) -> np.array:
+    """
+    load numpy array data from file
+    file_path: str location of file to load
+    return: np.array data loaded
+    """
+    try:
+        with open(file_path, "rb") as file_obj:
+            return np.load(file_obj)
+    except Exception as e:
+        raise NetworkSecurityException(e, sys) from e
+
+
+def evaluate_models(X_train, y_train,X_test,y_test,models,param):
+    try:
+        report = {}
+
+        for i in range(len(list(models))):
+            model = list(models.values())[i]
+            para=param[list(models.keys())[i]]
+
+            gs = GridSearchCV(model,para,cv=3)
+            gs.fit(X_train,y_train)
+
+            model.set_params(**gs.best_params_)
+            model.fit(X_train,y_train)
+
+            #model.fit(X_train, y_train)  # Train model
+
+            y_train_pred = model.predict(X_train)
+
+            y_test_pred = model.predict(X_test)
+
+            train_model_score = r2_score(y_train, y_train_pred)
+
+            test_model_score = r2_score(y_test, y_test_pred)
+
+            report[list(models.keys())[i]] = test_model_score
+
+        return report
+
+    except Exception as e:
+        raise NetworkSecurityException(e, sys)
