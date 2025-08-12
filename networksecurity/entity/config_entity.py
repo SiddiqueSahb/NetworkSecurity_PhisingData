@@ -1,6 +1,5 @@
 from datetime import datetime
 import os
-from networksecurity.components import data_ingestion
 from networksecurity.constant import training_pipeline
 
 

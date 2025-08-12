@@ -1,0 +1,6 @@
+[2025-08-12 20:14:55,721] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[2025-08-12 20:14:55,730] 107 dagshub - INFO - Accessing as SiddiqueSahb
+[2025-08-12 20:14:56,102] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/repos/SiddiqueSahb/NetworkSecurity_PhisingData "HTTP/1.1 200 OK"
+[2025-08-12 20:14:56,540] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[2025-08-12 20:14:56,544] 107 dagshub - INFO - Initialized MLflow to track repo "SiddiqueSahb/NetworkSecurity_PhisingData"
+[2025-08-12 20:14:56,544] 107 dagshub - INFO - Repository SiddiqueSahb/NetworkSecurity_PhisingData initialized!

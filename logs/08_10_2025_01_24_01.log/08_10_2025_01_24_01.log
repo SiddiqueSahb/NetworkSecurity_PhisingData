@@ -1,0 +1,28 @@
+[2025-08-10 01:24:03,595] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[2025-08-10 01:24:03,608] 107 dagshub - INFO - Accessing as SiddiqueSahb
+[2025-08-10 01:24:03,964] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/repos/SiddiqueSahb/NetworkSecurity_PhisingData "HTTP/1.1 200 OK"
+[2025-08-10 01:24:04,299] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[2025-08-10 01:24:04,304] 107 dagshub - INFO - Initialized MLflow to track repo "SiddiqueSahb/NetworkSecurity_PhisingData"
+[2025-08-10 01:24:04,305] 107 dagshub - INFO - Repository SiddiqueSahb/NetworkSecurity_PhisingData initialized!
+[2025-08-10 01:24:04,305] 19 root - INFO - Initiate the data ingestion
+[2025-08-10 01:24:07,130] 67 root - INFO - Splitting data into train and test
+[2025-08-10 01:24:07,130] 68 root - INFO - Exited split_data_as_train_test method of DataIngestion class
+[2025-08-10 01:24:07,130] 71 root - INFO - Exporting train and test file path.
+[2025-08-10 01:24:07,162] 74 root - INFO - Exported train and test file path.
+[2025-08-10 01:24:07,165] 24 root - INFO - Initiate the data Validation
+[2025-08-10 01:24:07,175] 62 root - INFO - Required number of columns: 2
+[2025-08-10 01:24:07,175] 63 root - INFO - Dataframe has columns: 31
+[2025-08-10 01:24:07,175] 62 root - INFO - Required number of columns: 2
+[2025-08-10 01:24:07,175] 63 root - INFO - Dataframe has columns: 31
+[2025-08-10 01:24:07,269] 26 root - INFO - data Validation Completed
+[2025-08-10 01:24:07,269] 29 root - INFO - data Transformation started
+[2025-08-10 01:24:07,269] 71 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[2025-08-10 01:24:07,269] 73 root - INFO - Starting data transformation
+[2025-08-10 01:24:07,280] 53 root - INFO - Entered get_data_transformer_object method of Transformation class
+[2025-08-10 01:24:07,280] 59 root - INFO - Initialise KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[2025-08-10 01:24:07,284] 63 root - INFO - Entered the save_object method of MainUtils class
+[2025-08-10 01:24:07,286] 72 root - INFO - Exited the save_object method of MainUtils class
+[2025-08-10 01:24:07,286] 63 root - INFO - Entered the save_object method of MainUtils class
+[2025-08-10 01:24:07,286] 72 root - INFO - Exited the save_object method of MainUtils class
+[2025-08-10 01:24:07,287] 33 root - INFO - data Transformation completed
+[2025-08-10 01:24:07,287] 35 root - INFO - Model Training sstared
